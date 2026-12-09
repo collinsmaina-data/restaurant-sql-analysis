@@ -35,3 +35,8 @@ An exploratory data analysis of a restaurant's menu offerings and customer order
 mysql -u root < create_restaurant_db.sql
 mysql -u root -t < analysis_queries.sql
 ```
+
+## Actionable Business Recommendations
+* **Promote High-Margin Italian Dishes:** Italian entrees drive the largest customer bills (such as Order #440 at $192.15) and carry the highest average price ($16.75). Featuring Italian combo platters or pairing them with popular starters can boost average order value.
+* **Bundle Best-Sellers with Low-Demand Items:** Pair top-ordered items like **Hamburgers** (622 orders) and **Edamame** (620 orders) with slower-moving sides like **Potstickers** (205 orders) to increase item discovery without heavy discounting.
+* **Review or Refresh Underperforming Menu Items:** **Chicken Tacos** (123 orders) significantly trail the rest of the menu. Consider gathering customer feedback, adjusting the recipe, or replacing the dish to streamline kitchen prep costs.
